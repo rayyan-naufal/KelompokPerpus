@@ -1,0 +1,17 @@
+# OS junk files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependency directories (if any nodejs/composer used later)
+node_modules/
+vendor/
+
+# Environment variables (if used later)
+.env
