@@ -43,13 +43,13 @@ Ikuti langkah berikut untuk menjalankan di Localhost (XAMPP).
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/username/PerpusKita.git
+git clone https://github.com/rayyan-naufal/KelompokPerpus.git
 ```
 
 ### 2. Setup Database
 1.  Buka **phpMyAdmin** (`http://localhost/phpmyadmin`).
 2.  Buat database baru dengan nama `perpustakaan`.
-3.  Import file `database_setup.sql` (atau copy query SQL yang disediakan).
+3.  Klik tab **Import**, pilih file `perpustakaan.sql` yang ada di dalam folder proyek ini, lalu klik **Go**.
 
 ### 3. Konfigurasi
 Pastikan file `includes/koneksi.php` sesuai dengan settingan XAMPP Anda:
@@ -70,9 +70,9 @@ Gunakan akun ini untuk login pertama kali:
 ## 📂 Struktur Folder
 ```text
 /PerpusKita
-├── assets/
-│   └── css/          # File Stylesheet (style.css)
+├── assets/           # File Stylesheet (style.css)
 ├── includes/         # File Parsial (koneksi.php, sidebar.php)
+├── perpustakaan.sql  # File Database
 ├── anggota.php       # Modul Anggota
 ├── buku.php          # Modul Buku
 ├── transaksi.php     # Modul Transaksi
@@ -84,4 +84,4 @@ Gunakan akun ini untuk login pertama kali:
 Didistribusikan untuk keperluan pendidikan. Silakan digunakan dan dimodifikasi.
 
 ---
-*Dibuat dengan ❤️ oleh Kelompok Kita*
+*Dibuat dengan oleh Kelompok Kita*
